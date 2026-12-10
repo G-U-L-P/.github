@@ -16,7 +16,7 @@ A stylish, fully customisable habit tracker for Windows. It has streaks, a heatm
 
 ## About
 
-G.U.L.P Softwares builds simple, good-looking tools that respect your privacy. We write in Python and C++.
+G.U.L.P Software's builds simple, good-looking tools that are Educational and Helpful. We write in Python and C++.
 
 ## Contact
 
