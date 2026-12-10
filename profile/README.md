@@ -1,6 +1,6 @@
 # G.U.L.P Softwares
 
-**Clean, customisable software built with care.**
+**Clean, customisable software built with care. (And the ones you like too *smirk* )**
 
 ---
 
