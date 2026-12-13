@@ -71,7 +71,7 @@ A Python-based desktop application designed to demonstrate desktop automation an
 
 ## About G.U.L.P
 
-G.U.L.P Softwares is an independent software development initiative founded and owned by **Dhruv J Prakash**.
+G.U.L.P Softwares is an independent software development initiative founded and owned by **Danny**.
 
 We build software that is useful, customizable, and enjoyable to work with. Our projects primarily use technologies such as Python and C++, with a focus on practical functionality and thoughtful interfaces.
 
@@ -87,4 +87,4 @@ Open an **Issue** in the repository of the project concerned.
 
 © 2026 G.U.L.P Softwares. All rights reserved.
 
-**Founded and owned by Dhruv.**
+**Founded and owned by Danny.**
