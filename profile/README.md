@@ -87,4 +87,4 @@ Open an **Issue** in the repository of the project concerned.
 
 © 2026 G.U.L.P Softwares. All rights reserved.
 
-**Founded and owned by Dhruv J Prakash.**
+**Founded and owned by Dhruv.**
